@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proporzioni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>proporzioni</h1>
+    <p class="istruzioni">lascia vuoto con ? quello che vuoi trovare.</p>
+
+    <p class="frase">
+      Se
+      <input type="number" data-k="a" inputmode="decimal" placeholder="?">
+      di
+      <input type="text" class="testo" data-k="l1" placeholder="cosa? (es. farina)">
+      corrispondono a
+      <input type="number" data-k="b" inputmode="decimal" placeholder="?">
+      di
+      <input type="text" class="testo" data-k="l2" placeholder="cosa? (es. persone)">,
+      allora
+      <input type="number" data-k="c" inputmode="decimal" placeholder="?">
+      di <span class="eco" data-eco="l1"></span>
+      corrispondono a
+      <input type="number" data-k="d" inputmode="decimal" placeholder="?">
+      di <span class="eco" data-eco="l2"></span>.
+    </p>
+
+    <p class="didascalia">stessi dati in tabella (puoi scrivere anche qui):</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th><input type="text" data-k="l1" placeholder="cosa?"></th>
+          <th><input type="text" data-k="l2" placeholder="cosa?"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>di partenza</th>
+          <td><input type="number" data-k="a" inputmode="decimal" placeholder="?"></td>
+          <td><input type="number" data-k="b" inputmode="decimal" placeholder="?"></td>
+        </tr>
+        <tr>
+          <th>nuovo</th>
+          <td><input type="number" data-k="c" inputmode="decimal" placeholder="?"></td>
+          <td><input type="number" data-k="d" inputmode="decimal" placeholder="?"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="pulsanti">
+      <button id="calcola">calcola</button>
+      <button id="azzera" class="secondario">azzera</button>
+    </div>
+    <button id="esempio" class="secondario largo">mostra un esempio</button>
+
+    <p id="risultato"></p>
+    <p id="passaggio"></p>
+
+    <details>
+      <summary>come riempio i dati?</summary>
+      <p>Devi controllare che nella tabella, i dati nella stessa colonna abbiano la stessa unità. Quindi se una cosa è in chili e l'altra in grammi, non va bene :( </p>
+      <p>Nella riga "di partenza" scrivi ciò che conosci. Nella riga "nuovo" scrivi quello che hai e lascia vuota la casella da trovare.</p>
+      <p>Il calcolo: moltiplica in diagonale i due numeri che conosci e dividi per quello che resta.</p>
+      <p>Esempio: 200 g di farina bastano per 4 persone. Se le persone sono 6, quanti grammi servono? (200 × 6) / 4 = 300 g.</p>
+    </details>
+  </main>
+
+  <script src="sctpt.js"></script>
+</body>
+</html>
