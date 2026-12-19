@@ -9,22 +9,23 @@
 <body>
   <main>
     <h1>proporzioni</h1>
-    <p class="istruzioni">lascia vuoto con ? quello che vuoi trovare.</p>
+    <p class="istruzioni">lascia vuoto con ? quello che vuoi trovare.
+    (serve sempre che ci sia un ? altrimenti il calcolo non funziona)</p>
 
     <p class="frase">
       Se
-      <input type="number" data-k="a" inputmode="decimal" placeholder="?">
+      <input type="text" data-k="a" inputmode="decimal" placeholder="?">
       di
       <input type="text" class="testo" data-k="l1" placeholder="cosa? (es. farina)">
       corrispondono a
-      <input type="number" data-k="b" inputmode="decimal" placeholder="?">
+      <input type="text" data-k="b" inputmode="decimal" placeholder="?">
       di
       <input type="text" class="testo" data-k="l2" placeholder="cosa? (es. persone)">,
       allora
-      <input type="number" data-k="c" inputmode="decimal" placeholder="?">
+      <input type="text" data-k="c" inputmode="decimal" placeholder="?">
       di <span class="eco" data-eco="l1"></span>
       corrispondono a
-      <input type="number" data-k="d" inputmode="decimal" placeholder="?">
+      <input type="text" data-k="d" inputmode="decimal" placeholder="?">
       di <span class="eco" data-eco="l2"></span>.
     </p>
 
@@ -41,13 +42,13 @@
       <tbody>
         <tr>
           <th>di partenza</th>
-          <td><input type="number" data-k="a" inputmode="decimal" placeholder="?"></td>
-          <td><input type="number" data-k="b" inputmode="decimal" placeholder="?"></td>
+          <td><input type="text" data-k="a" inputmode="decimal" placeholder="?"></td>
+          <td><input type="text" data-k="b" inputmode="decimal" placeholder="?"></td>
         </tr>
         <tr>
           <th>nuovo</th>
-          <td><input type="number" data-k="c" inputmode="decimal" placeholder="?"></td>
-          <td><input type="number" data-k="d" inputmode="decimal" placeholder="?"></td>
+          <td><input type="text" data-k="c" inputmode="decimal" placeholder="?"></td>
+          <td><input type="text" data-k="d" inputmode="decimal" placeholder="?"></td>
         </tr>
       </tbody>
     </table>
